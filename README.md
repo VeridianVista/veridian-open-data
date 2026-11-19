@@ -19,10 +19,10 @@ First and second venture funds that closed capital on the record in roughly the 
 months, plus later/other closings in the same window. Where no one reported a close, it is
 taken from the manager's own **SEC Form D** filing — the public, signed document — and
 linked. The figure is the one the source states. A snapshot of
-[vervista.com/vc](https://vervista.com/vc/); refreshed periodically (no fixed cadence —
-treat each pull as a dated snapshot).
+[vervista.com/vc](https://vervista.com/vc/); a new snapshot every two weeks, on the Wednesday a
+write-up goes out on https://vervista.com/research/ (each pull is a dated snapshot).
 
-**Snapshot: 2026-11-12 — 117 closings, 52 of them first or second funds.**
+**Snapshot: 2026-11-16 — 112 closings, 51 of them first or second funds.**
 
 | Column | Meaning |
 |---|---|
@@ -34,6 +34,7 @@ treat each pull as a dated snapshot).
 | `source_host` | The host of the citation (e.g. `sec.gov`, a press outlet). |
 | `source_url` | Direct link to the filing or report the row was taken from. |
 | `tier` | `first_second` (a first or second fund) or `later` (a later/other closing in the same window). |
+| `offering_target_usd` | For a fund still raising on its SEC Form D (sold so far under 95% of the target the filing states): that target, in USD. Blank otherwise, and blank when the filing gives no fixed target. |
 
 **What it is not.** Not a ranking, not an endorsement, and not a claim any manager will
 return a dollar. No scores, no thesis, no contact details — only facts a reader could verify
@@ -42,7 +43,7 @@ from the linked source. A closing with no citation is not listed.
 ## How to cite
 
 > Veridian Vista, *Open VC Data — first & second funds*, https://vervista.com/vc/,
-> snapshot 2026-11-12. CC BY 4.0.
+> snapshot 2026-11-16. CC BY 4.0.
 
 ## License
 
