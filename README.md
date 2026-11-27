@@ -22,7 +22,7 @@ linked. The figure is the one the source states. A snapshot of
 [vervista.com/vc](https://vervista.com/vc/); a new snapshot every two weeks, on the Wednesday a
 write-up goes out on https://vervista.com/research/ (each pull is a dated snapshot).
 
-**Snapshot: 2026-11-16 — 112 closings, 51 of them first or second funds.**
+**Snapshot: 2026-11-23 — 128 closings, 66 of them first or second funds.**
 
 | Column | Meaning |
 |---|---|
@@ -43,7 +43,7 @@ from the linked source. A closing with no citation is not listed.
 ## How to cite
 
 > Veridian Vista, *Open VC Data — first & second funds*, https://vervista.com/vc/,
-> snapshot 2026-11-16. CC BY 4.0.
+> snapshot 2026-11-23. CC BY 4.0.
 
 ## License
 

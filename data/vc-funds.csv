@@ -1,18 +1,36 @@
 fund_name,fund_number,amount_usd,announced_on,announced_precision,source_host,source_url,tier,offering_target_usd
+Col Ventures Fund I,I,30300000,2026-11-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2148993/000214899326000002/0002148993-26-000002-index.htm,first_second,60000000
+CP Overture II,II,35425000,2026-11-06,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2095144/000209514426000001/0002095144-26-000001-index.htm,first_second,75000000
+Mirae Asset Prism Fund I,I,35000000,2026-11-06,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2164758/000216475826000001/0002164758-26-000001-index.htm,first_second,
+No Label Ventures II,II,20218500,2026-11-05,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2101953/000210195326000003/0002101953-26-000003-index.htm,first_second,
+Picture Capital Leaders Fund I,I,18000000,2026-11-03,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2162252/000216225226000001/0002162252-26-000001-index.htm,first_second,
+Vashon Venture Fund I,I,8262100,2026-10-30,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2152512/000215251226000002/0002152512-26-000002-index.htm,first_second,25000000
+Medici Capital Partners II,II,7850000,2026-10-29,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2146135/000214613526000001/0002146135-26-000001-index.htm,first_second,
+GCM Ventures Fund I,I,10600000,2026-10-29,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2164725/000216472526000001/0002164725-26-000001-index.htm,first_second,15000000
+Fanatic Capital I,I,8210000,2026-10-28,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2160565/000216056526000002/0002160565-26-000002-index.htm,first_second,15000000
+Monocle Ventures I,I,9084245,2026-10-27,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2142246/000214224626000002/0002142246-26-000002-index.htm,first_second,15000000
+Crystal Venture Partners Fund II,II,25309998,2026-10-22,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2162431/000208111126000200/0002081111-26-000200-index.htm,first_second,
+FAFO Fund I,I,10100000,2026-10-09,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2162020/000181455426000232/0001814554-26-000232-index.htm,first_second,
+OT Frontier Fund I,I,6526744,2026-09-30,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2161843/000216184326000001/0002161843-26-000001-index.htm,first_second,
+Story VP II,II,63095000,2026-09-23,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2153230/000215323026000002/0002153230-26-000002-index.htm,first_second,
+Swish Ventures Early II,II,216599000,2026-09-23,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2157004/000123191926001429/0001231919-26-001429-index.htm,first_second,250000000
 Formation Lights I,I,7339847,2026-09-22,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2153808/000215380826000001/0002153808-26-000001-index.htm,first_second,
 GV Fund II,II,21550000,2026-09-17,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2152945/000215294526000001/0002152945-26-000001-index.htm,first_second,50000000
 Begin Capital II,II,39731000,2026-09-14,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2143111/000214311126000001/0002143111-26-000001-index.htm,first_second,100000000
 Noar Ventures II,II,14152000,2026-09-08,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2153199/000131586326000677/0001315863-26-000677-index.htm,first_second,
+Crane US I,I,100000000,2026-09-05,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2156054/000215605426000001/0002156054-26-000001-index.htm,first_second,
 Linse Ignition UF II,II,15000000,2026-09-04,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2154667/000215466726000001/0002154667-26-000001-index.htm,first_second,20000000
 Uma Ventures VIII-I,I,11050000,2026-09-03,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2154416/000215441626000001/0002154416-26-000001-index.htm,first_second,
-EXOSCALETON Ventures Fund I,I,5800000,2026-08-19,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2148998/000214899826000001/0002148998-26-000001-index.htm,first_second,15000000
+Captain Ventures Fund I,I,31271000,2026-08-25,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2157530/000215753026000001/0002157530-26-000001-index.htm,first_second,
+Island Green AD-I,I,17000000,2026-08-24,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2153787/000215378726000002/0002153787-26-000002-index.htm,first_second,
 Dauntless European Dominance I,I,9830000,2026-08-19,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2154076/000112329226001331/0001123292-26-001331-index.htm,first_second,
+EXOSCALETON Ventures Fund I,I,5800000,2026-08-19,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2148998/000214899826000001/0002148998-26-000001-index.htm,first_second,15000000
 PEER VC Fund II,II,28625000,2026-08-17,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2083114/000208311426000002/0002083114-26-000002-index.htm,first_second,50000000
 OpenAI Startup Fund II,II,400000000,2026-08-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2133720/000213372026000001/0002133720-26-000001-index.htm,first_second,
-Qiming Biotech I,I,8000000,2026-08-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2150194/000123191926000939/0001231919-26-000939-index.htm,first_second,
 Traverse Ventures Fund I,I,10250000,2026-08-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2086184/000208618426000001/0002086184-26-000001-index.htm,first_second,
-NeXeption Capital Fund I,I,12565100,2026-07-31,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2146458/000214645826000001/0002146458-26-000001-index.htm,first_second,25000000
+Qiming Biotech I,I,8000000,2026-08-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2150194/000123191926000939/0001231919-26-000939-index.htm,first_second,
 Civilisation I,I,6536000,2026-07-31,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2137579/000213757926000001/0002137579-26-000001-index.htm,first_second,10000000
+NeXeption Capital Fund I,I,12565100,2026-07-31,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2146458/000214645826000001/0002146458-26-000001-index.htm,first_second,25000000
 Atlas Equities I,I,26000000,2026-07-28,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2149073/000214907326000001/0002149073-26-000001-index.htm,first_second,50000000
 NOVA Prime Fund I,I,12100000,2026-07-22,day,sec.gov,https://www.sec.gov/Archives/edgar/data/1986128/000198612826000004/0001986128-26-000004-index.htm,first_second,
 Construct Capital Select Fund II,II,150000000,2026-07-21,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2142610/000214261026000001/0002142610-26-000001-index.htm,first_second,
@@ -24,19 +42,19 @@ Omni Ventures,I,33000000,2026-07-07,day,vcwire.tech,https://vcwire.tech/2026/07/
 Marlinspike Partners,II,127000000,2026-07-06,day,vcwire.tech,https://vcwire.tech/2026/07/06/marlinspike-partners-closes-fund-ii-at-127m/,first_second,
 Climentum Capital,II,66000000,2026-07-03,day,eu-startups.com,https://www.eu-startups.com/2026/07/danish-climate-vc-climentum-capital-launches-fund-ii-with-e60-million-first-close/,first_second,
 Vicus Ventures,I,55000000,2026-07-02,day,cryptorank.io,https://cryptorank.io/news/feed/vicus-ventures-55-m-debut-seed-fund,first_second,
-Ruya Ventures,I,50000000,2026-07-01,day,vcwire.tech,https://vcwire.tech/2026/07/01/ruya-ventures-closes-first-pre-seed-fund-at-50m/,first_second,
 Riot Ventures Select Fund I,I,131000000,2026-07-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2138292/000213829226000002/0002138292-26-000002-index.htm,first_second,
+Ruya Ventures,I,50000000,2026-07-01,day,vcwire.tech,https://vcwire.tech/2026/07/01/ruya-ventures-closes-first-pre-seed-fund-at-50m/,first_second,
 Nadia Partners (AI Fund I),I,9500000,2026-07-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2144478/000214447826000001/0002144478-26-000001-index.htm,first_second,35000000
 Voltage Ventures Fund I,I,17800000,2026-06-30,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2140639/000092963826002584/0000929638-26-002584-index.htm,first_second,
-ARK Strategic Capital Fund II,II,5250000,2026-06-29,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2148841/000214884126000001/0002148841-26-000001-index.htm,first_second,
 Osney Capital,I,76000000,2026-06-29,day,eu-startups.com,https://www.eu-startups.com/2026/06/amid-rising-uk-cyber-talent-growth-osney-capital-closes-oversubscribed-e69-million-debut-fund/,first_second,
+ARK Strategic Capital Fund II,II,5250000,2026-06-29,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2148841/000214884126000001/0002148841-26-000001-index.htm,first_second,
 Discipulus Ventures,II,30000000,2026-06-29,day,fundmomentum.vc,https://fundmomentum.vc/blog/discipulus-ventures-30m-fund-el-segundo-hardtech-diepenbrock-2026,first_second,
 Eckuity Capital,II,,2026-06-26,day,vcwire.tech,https://vcwire.tech/2026/06/26/eckuity-capital-holds-first-close-of-fund-ii/,first_second,
 OCA Roadrunner II,II,10540000,2026-06-25,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2140673/000214067326000001/0002140673-26-000001-index.htm,first_second,
 Robin Capital,II,13000000,2026-06-25,day,cryptorank.io,https://cryptorank.io/news/feed/robin-capital-fund-ii-second-close,first_second,
-NEWTOPIA INVESTMENTS II,II,18525000,2026-06-24,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2144162/000214416226000002/0002144162-26-000002-index.htm,first_second,75000000
 DayMark Wealth Partners,I,25000000,2026-06-24,day,vcwire.tech,https://vcwire.tech/2026/06/24/daymark-wealth-partners-closes-25m-daymark-fund-i-in-partnership-with-opto-investments/,first_second,
 Pachamama Ventures,I,5000000,2026-06-24,day,impactalpha.com,https://impactalpha.com/pachamama-ventures-closes-debut-fund-to-decarbonize-industry-energy-and-freight/,first_second,
+NEWTOPIA INVESTMENTS II,II,18525000,2026-06-24,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2144162/000214416226000002/0002144162-26-000002-index.htm,first_second,75000000
 Vesta Ventures Fund II,II,10000000,2026-06-19,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2139575/000213957526000001/0002139575-26-000001-index.htm,first_second,
 NeoGenesis Capital Fund I,I,33080000,2026-06-18,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2132297/000213229726000001/0002132297-26-000001-index.htm,first_second,
 THENA Capital,I,57000000,2026-06-14,day,pulse2.com,https://pulse2.com/thena-capital-raises-45-million-fund-i-to-back-uk-medtech-startups/,first_second,
@@ -47,14 +65,17 @@ Leo Capital Fund I,I,7550000,2026-06-02,day,sec.gov,https://www.sec.gov/Archives
 Carbon Silicon Fund I,I,20000000,2026-06-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2135304/000213530426000001/0002135304-26-000001-index.htm,first_second,32000000
 PUMA VC Fund II,II,17765000,2026-05-28,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2139634/000213963426000002/0002139634-26-000002-index.htm,first_second,
 Transition VC,II,150000000,2026-05-27,day,vcwire.tech,https://vcwire.tech/2026/05/27/transition-ventures-closes-fund-ii-at-150m/,first_second,
-Cleo Ventures,II,34000000,2026-05-22,day,vcwire.tech,https://vcwire.tech/2026/05/22/cleo-ventures-closes-second-fund-at-e30m/,first_second,
-neoteq ventures,II,28000000,2026-05-21,day,startbase.com,https://www.startbase.com/news/nrw-bank-investiert-10-millionen-euro-in-zweiten-fonds-von-neoteq-ventures/,first_second,
-Veriten,II,105000000,2026-05-20,day,vcwire.tech,https://vcwire.tech/2026/05/20/veriten-holds-first-close-of-fund-ii-at-105m/,first_second,
+Inspired Capital Partners IV,,450000000,2026-10-19,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2160899/000090514826004560/0000905148-26-004560-index.htm,later,
+True Beauty Ventures III,,54695000,2026-10-05,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2160195/000216019526000001/0002160195-26-000001-index.htm,later,
+SeaX Fund III,,26000000,2026-10-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2160147/000216014726000001/0002160147-26-000001-index.htm,later,
+Alpha Partners Fund IV,,42675000,2026-10-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2157372/000215737226000001/0002157372-26-000001-index.htm,later,
+Duration Ventures I Leadership Partners,,7785000,2026-09-16,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2155036/000215503626000002/0002155036-26-000002-index.htm,later,
 GT Venture III,,25050000,2026-09-15,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2150599/000090514826004244/0000905148-26-004244-index.htm,later,
 Webb Investment Network Fund III,,25000000,2026-09-14,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2153642/000215364226000001/0002153642-26-000001-index.htm,later,
 AHOY CAPITAL SPINNAKER FUND III,,15000000,2026-09-11,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2155630/000215563026000001/0002155630-26-000001-index.htm,later,35000000
 Script Capital IV,,20000000,2026-09-03,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2152781/000215278126000001/0002152781-26-000001-index.htm,later,
 SJF Ventures VI,,49053419,2026-08-27,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2152814/000092963826003504/0000929638-26-003504-index.htm,later,
+MESH Invest X,,13234386,2026-08-27,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2149909/000214990926000001/0002149909-26-000001-index.htm,later,
 Soma Capital AI Fund VI,,80000000,2026-08-20,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2137796/000213779626000001/0002137796-26-000001-index.htm,later,
 Prudence Fund IV,,33647000,2026-08-14,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2149193/000110465926100750/0001104659-26-100750-index.htm,later,125000000
 FPG Ad Ultra IV,,8525912,2026-08-13,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2151022/000215102226000001/0002151022-26-000001-index.htm,later,
@@ -68,46 +89,41 @@ Paradigm,,1200000000,2026-07-09,day,vcwire.tech,https://vcwire.tech/2026/07/09/p
 Elevation Capital IX,,500000000,2026-07-09,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2139471/000147083126000710/0001470831-26-000710-index.htm,later,
 Sauce Capital GIFT Fund IV,,7900000,2026-07-07,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2146442/000147083126000846/0001470831-26-000846-index.htm,later,
 DSG Consumer Partners V INDIA,,21000000,2026-07-03,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2145184/000147083126000718/0001470831-26-000718-index.htm,later,
+Catalyst Fund,,30000000,2026-07-02,day,impactalpha.com,https://impactalpha.com/catalyst-fund-raises-30-million-to-derisk-african-climate-tech-for-global-use/,later,
 DNX Partners V,,20010000,2026-07-02,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2145640/000214564026000001/0002145640-26-000001-index.htm,later,200000000
 Golden Sparrow,,55000000,2026-07-02,day,indianstartupnews.com,https://indianstartupnews.com/news/sparrow-capital-closes-rs-475-crore-fund-iii-to-write-bigger-seed-cheques-for-startups-12126071,later,
-Catalyst Fund,,30000000,2026-07-02,day,impactalpha.com,https://impactalpha.com/catalyst-fund-raises-30-million-to-derisk-african-climate-tech-for-global-use/,later,
-Magnify Ventures,,47000000,2026-07-01,day,prnewswire.com,https://www.prnewswire.com/news-releases/magnify-ventures-launches-new-fund-to-build-the-ai-infrastructure-layer-of-the-care-economy-302815536.html,later,
 Globis Fund VIII,,50569029,2026-07-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2144699/000214469926000001/0002144699-26-000001-index.htm,later,
-Harpoon Ventures,,155000000,2026-07-01,day,vcwire.tech,https://vcwire.tech/2026/07/01/harpoon-ventures-closes-fund-iv-at-155m/,later,
 Cantos,,70000000,2026-07-01,day,tectonicdefense.com,https://www.tectonicdefense.com/first-look-cantos-raises-70m-fund-iv/,later,
+Harpoon Ventures,,155000000,2026-07-01,day,vcwire.tech,https://vcwire.tech/2026/07/01/harpoon-ventures-closes-fund-iv-at-155m/,later,
 Tapestry VC,,80000000,2026-07-01,day,uktech.news,https://www.uktech.news/funding/tapestry-vc-launches-60m-fund-to-back-repeat-founders,later,
+Magnify Ventures,,47000000,2026-07-01,day,prnewswire.com,https://www.prnewswire.com/news-releases/magnify-ventures-launches-new-fund-to-build-the-ai-infrastructure-layer-of-the-care-economy-302815536.html,later,
 InvestEco,,77000000,2026-07-01,day,impactalpha.com,https://impactalpha.com/investeco-closes-its-fourth-and-largest-sustainable-food-fund/,later,
 Colle Capital,,72000000,2026-06-29,day,venturecapitaljournal.com,https://www.venturecapitaljournal.com/colle-capital-partners-closes-on-71-7m-for-fund-iii/,later,
-Daybreak,,100000000,2026-06-26,day,digitalnative.tech,https://www.digitalnative.tech/p/daybreak-announcing-100m-in-new-funds,later,
 Framework Ventures,,400000000,2026-06-26,day,fortune.com,https://fortune.com/2026/06/26/framework-ventures-fourth-fund-400-million-frontier-technology-vance-spencer-michael-anderson/,later,
+Daybreak,,100000000,2026-06-26,day,digitalnative.tech,https://www.digitalnative.tech/p/daybreak-announcing-100m-in-new-funds,later,
 Senovo,,110000000,2026-06-26,day,fundmomentum.vc,https://fundmomentum.vc/blog/senovo-fund-iv-100m-close-b2b-software-category-leaders-europe-2026,later,
-Deep33,,200000000,2026-06-24,day,en.globes.co.il,https://en.globes.co.il/en/article-deep33-closes-200m-deep-tech-vc-fund-1001546983,later,
 Nucleo Ventures,,38000000,2026-06-24,day,seenews.com,https://seenews.com/news/romanias-nucleo-ventures-launches-34-mln-euro-fund-for-smes-in-cee-1296975,later,
-Menlo Ventures,,3000000000,2026-06-23,day,techcrunch.com,https://techcrunch.com/2026/06/23/after-betting-the-firm-on-anthropic-menlo-ventures-raises-victorious-3b-fund/,later,
+Deep33,,200000000,2026-06-24,day,en.globes.co.il,https://en.globes.co.il/en/article-deep33-closes-200m-deep-tech-vc-fund-1001546983,later,
 Norrsken Launcher,,88000000,2026-06-23,day,alpha-maven.com,https://alpha-maven.com/story/venture-capital/norrsken-launcher-raises-eur-82m-for-a-new-fund-amwatch,later,
-Hoxton Ventures,,60000000,2026-06-22,day,vcwire.tech,https://vcwire.tech/2026/06/22/hoxton-ventures-secures-60m-for-fourth-fund/,later,
+Menlo Ventures,,3000000000,2026-06-23,day,techcrunch.com,https://techcrunch.com/2026/06/23/after-betting-the-firm-on-anthropic-menlo-ventures-raises-victorious-3b-fund/,later,
 Seedcamp,,320000000,2026-06-22,day,vcwire.tech,https://vcwire.tech/2026/06/22/seedcamp-raises-320m-across-first-check-and-select-funds/,later,
+Hoxton Ventures,,60000000,2026-06-22,day,vcwire.tech,https://vcwire.tech/2026/06/22/hoxton-ventures-secures-60m-for-fourth-fund/,later,
 Wave Ventures,,11000000,2026-06-16,day,tech.eu,https://tech.eu/2026/06/16/wave-ventures-marks-decade-with-eur10m-fund-and-founder-grants/,later,
-Angel Invest,,44000000,2026-06-15,day,vcwire.tech,https://vcwire.tech/2026/06/15/angel-invest-closes-eur40m-fund-iii-adds-venture-partners-and-advisors/,later,
 Anterra Capital,,100000000,2026-06-15,day,eu-startups.com,https://www.eu-startups.com/2026/06/amsterdams-anterra-capital-hits-e86-million-first-close-for-fund-iii-as-ai-reshapes-food-and-agriculture/,later,
-Gutter Capital,,75000000,2026-06-15,day,upstartsmedia.com,https://www.upstartsmedia.com/p/deep-dive-gutter-elbow-grease-startups,later,
-Kos Biotechnology Partners,,123000000,2026-06-15,day,vcwire.tech,https://vcwire.tech/2026/06/15/kos-biotechnology-partners-holds-third-closing-of-global-life-sciences-fund-at-123m/,later,
+Angel Invest,,44000000,2026-06-15,day,vcwire.tech,https://vcwire.tech/2026/06/15/angel-invest-closes-eur40m-fund-iii-adds-venture-partners-and-advisors/,later,
 monday Ventures,,200000000,2026-06-15,day,en.globes.co.il,https://en.globes.co.il/en/article-mondaycom-launches-200m-venture-capital-arm-1001545882,later,
+Kos Biotechnology Partners,,123000000,2026-06-15,day,vcwire.tech,https://vcwire.tech/2026/06/15/kos-biotechnology-partners-holds-third-closing-of-global-life-sciences-fund-at-123m/,later,
+Gutter Capital,,75000000,2026-06-15,day,upstartsmedia.com,https://www.upstartsmedia.com/p/deep-dive-gutter-elbow-grease-startups,later,
 JStar Capital Investments VII,,7632333,2026-06-12,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2149422/000214942226000001/0002149422-26-000001-index.htm,later,
 Animal Capital,,33000000,2026-06-11,day,vcwire.tech,https://vcwire.tech/2026/06/11/animal-capital-closes-fund-iii-at-33m/,later,
-Pitchdrive,,66000000,2026-06-09,day,eu-startups.com,https://www.eu-startups.com/2026/06/antwerp-based-pitchdrive-closes-e60-million-fund-iv-to-back-ai-native-early-stage-startups/,later,
 Curiosity Venture Capital,,19000000,2026-06-09,day,vestbee.com,https://www.vestbee.com/insights/articles/curiosity-vc-raises-17-m,later,
+Pitchdrive,,66000000,2026-06-09,day,eu-startups.com,https://www.eu-startups.com/2026/06/antwerp-based-pitchdrive-closes-e60-million-fund-iv-to-back-ai-native-early-stage-startups/,later,
 byFounders,,148000000,2026-06-04,day,fundmomentum.vc,https://fundmomentum.vc/blog/byfounders-fund-iii-130m-new-nordics-oversubscribed-lovable-2026,later,
 Benchmark,,2000000000,2026-06-03,day,techcrunch.com,https://techcrunch.com/2026/06/03/benchmark-raises-its-first-ever-growth-fund-as-part-of-2b-capital-raise/,later,
-Version One Ventures,,108000000,2026-06-02,day,geekwire.com,https://www.geekwire.com/2026/version-one-ventures-raises-fresh-capital-for-early-bets-on-ai-robotics-and-deep-tech/,later,
 Blue Cloud Ventures,,300000000,2026-06-02,day,businesswire.com,https://www.businesswire.com/news/home/20260602186634/en/Blue-Cloud-Ventures-Announces-Final-Close-of-Blue-Cloud-Ventures-V,later,
+Version One Ventures,,108000000,2026-06-02,day,geekwire.com,https://www.geekwire.com/2026/version-one-ventures-raises-fresh-capital-for-early-bets-on-ai-robotics-and-deep-tech/,later,
 Springdale Ventures III,,13050000,2026-06-01,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2139171/000213917126000001/0002139171-26-000001-index.htm,later,75000000
-Opto Investments AI,,40000000,2026-05-28,day,citywire.com,https://citywire.com/ria/news/opto-closes-40m-ai-focused-venture-fund/a2490834,later,
 Working Capital Innovation Fund III,,24000000,2026-05-28,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2138861/000213886126000001/0002138861-26-000001-index.htm,later,100000000
+Opto Investments AI,,40000000,2026-05-28,day,citywire.com,https://citywire.com/ria/news/opto-closes-40m-ai-focused-venture-fund/a2490834,later,
 Longwall Ventures,,110000000,2026-05-27,day,ifamagazine.com,https://ifamagazine.com/british-business-bank-commits-50m-to-longwall-fund-4/,later,
 "Genesia Ventures, Inc.",,113000000,2026-05-27,day,techinasia.com,https://www.techinasia.com/japans-genesia-ventures-closes-113m-fund,later,
-Bracket Capital Growth Partners III,,60000000,2026-05-24,day,sec.gov,https://www.sec.gov/Archives/edgar/data/2137463/000213746326000001/0002137463-26-000001-index.htm,later,
-Bridgewest Ventures NZ,,60000000,2026-05-23,day,prnewswire.com,https://www.prnewswire.com/news-releases/bridgewest-ventures-opens-access-to-new-zealands-fast-rising-deep-tech-market-through-nz60-2-million-venture-fund-raise-302780639.html,later,
-N49P,,25000000,2026-05-21,day,betakit.com,https://betakit.com/n49ps-25-million-usd-first-close-for-fund-iv-will-help-it-hunt-more-diamonds-in-the-rough/,later,
-Convective Capital,,85000000,2026-05-21,day,techcrunch.com,https://techcrunch.com/2026/05/21/convective-capital-raises-an-85-million-fund-to-build-disaster-resilience/,later,
-Skybound Venture Capital,,38000000,2026-05-20,day,tech.eu,https://tech.eu/2026/05/20/skybound-launches-with-38m-to-back-early-deeptech-founders/,later,
